@@ -1,26 +1,21 @@
 # Joaquin Abuin
 
-Founder of [Lokebox](https://lokebox.com).
+**AI Automation & Implementation Builder**
 
-I work on business automation, system integrations and internal tools.
+I build business automation, system integrations and internal tools around real operational workflows.
 
-Most of the projects I care about start with an operational problem: too much manual work, information spread across different tools, repeated data entry, or software that does not quite fit the way the business actually works.
+My work is AI-assisted with Claude Code and Codex, with hands-on implementation across Node.js / TypeScript, APIs, webhooks, Supabase / PostgreSQL, messaging platforms and deployment workflows.
 
-My role is to understand that operation first and then decide what is worth automating, connecting or building.
+I usually start from an operational problem: manual work, fragmented information, repeated data entry or systems that do not match how the business actually operates. From there I define the workflow, boundaries and acceptance criteria, implement it, test it and iterate in production.
 
-## What I work on
+A principle I use frequently: **AI where language is ambiguous; deterministic logic where money, permissions and system state are involved.**
 
-- Business process automation
-- API and system integrations
-- Internal tools and dashboards
-- Operational and administrative software
-- Document and messaging workflows
-- Custom web applications
+## Selected work
 
-## Current work
+### [Lokebox technical case study](https://github.com/JoaqAb/lokebox-case-study)
 
-I am currently building Lokebox, a platform we use to implement solutions around real business operations.
+A public technical record of a production operations platform covering conversational workflows, WhatsApp and Telegram integrations, Supabase/PostgreSQL, multi-tenant isolation, internal tools, AI guardrails, QA and implementation delivery.
 
-The product grew out of tools I originally built for my own businesses in ecommerce and distribution. That experience still shapes how I approach software today: understand the work first, then build what is actually useful.
+## Links
 
-You can see a public overview here: [Lokebox case study](https://github.com/JoaqAb/lokebox-case-study)
+[Portfolio](https://lokebox.com/portfolio) · [Lokebox](https://lokebox.com)
